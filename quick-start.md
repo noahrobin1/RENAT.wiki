@@ -1,0 +1,1 @@
+# a quick start with preinstall RENAT vm
